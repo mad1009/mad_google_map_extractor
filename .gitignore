@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PyInstaller
+dist/
+build/
+*.spec.bak
+*.manifest
+*.exe
+*.app
+
+# Project specific
+output/*.csv
+output/*.xlsx
+logs/*.log
+config/proxies.txt
+.env
+
+# Keep directories
+!output/.gitkeep
+!logs/.gitkeep
+project_info.html
